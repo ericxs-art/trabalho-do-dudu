@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>ALUNOS</title>
+  </head>
+  <body>
+    <div class="coitaner">
+      <div class="titulo">
+        <h1>Gerenciador de alunos</h1>
+        <p>cadastre,edite,busque e remove alunos</p>
+      </div>
+      <main class="conteudo">
+        <form class="form">
+          <h1>Cadastro de Aluno</h1>
+          <div class="grupo">
+            <label for="nome">Nome</label>
+            <input
+              type="text"
+              placeholder="Nome do aluno"
+              id="nome"
+              name="nome"
+            />
+          </div>
+          <div class="grupo">
+            <label for="idade">Idade</label>
+            <input
+              type="number"
+              placeholder="Idade do aluno"
+              id="idade"
+              name="idade"
+            />
+          </div>
+          <div class="grupo">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              placeholder="Email do aluno"
+              id="email"
+              name="email"
+            />
+          </div>
+          <div class="grupo">
+            <label for="numero">Número</label>
+            <input
+              type="text"
+              placeholder="Número do aluno"
+              id="numero"
+              name="numero"
+            />
+          </div>
+
+          <button id="btn-cadastrar" type="submit">Cadastrar</button>
+        </form>
+        <section>
+          <div class="pesquisa">
+            <input type="text" id="input-busca" placeholder="Buscar por nome" />
+            <button type="button" id="btn-buscar">Buscar</button>
+          </div>
+          <ul class="lista-alunos">
+            <li class="alunos">
+              <h3>João do grau</h3>
+              <p>23 anos</p>
+              <p>joao@gmail.com</p>
+              <p>(27)99999-9999</p>
+              <div class="acoes">
+                <button>Editar</button>
+                <button>Apagar</button>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>

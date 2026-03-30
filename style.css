@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+}
+body{
+    background-color: darkred;
+    color: white;
+}
+.coitaner{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.titulo{
+    margin-bottom: 40-x;
+}
+.titulo h1{
+    font-size: 32px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 8px;
+}
+.titulo p{
+    font-size: 16px;
+    color: #ffffff;
+}
+.conteudo{
+    display: grid;
+    grid-template-columns: 450px 1fr;
+    border-radius: 12px;
+    align-items: start;
+    gap: 30px;
+}
+.form{
+    background-color: #18181b;
+    border-radius: 12px;
+    padding: 32px;
+    border: 1px solid #fdfdff;    
+}
+.form h1{
+    font-size: 20px;
+    font-weight: 600;
+    color: #22c55e;
+    margin-bottom: 32px;
+}
+.grupo{
+    margin-bottom: 24px;
+}
+.grupo label{
+    display: block;
+    font-size: 14px;
+    color: #e7e7e7;
+    margin-bottom: 8px;
+}
+.grupo input,
+.grupo textarea{
+    width: 100%;
+    padding: 12px 16px;
+    color: rgb(5, 3, 0);
+    border: 1px solid beige;
+    border-radius: 8px;
+    color: rgb(150, 15, 15);
+    outline: none;
+}
+.form button{
+    width: 100%;
+    padding: 14px;
+    background-color: darkred;
+    color: #fdfdff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.grupo textarea{
+    resize: none;
+    min-height: 100px;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.pesquisa{
+    display: flex;
+    gap: 12px;
+}
+.pesquisa input{
+    flex: 1;
+    padding: 14px 20px;
+    background-color: #18181b;
+    border: 1px solid darkred;
+    border-radius: 8px;
+    color: #fdfdff;
+    font-size: 14px;
+    outline: none;
+}
+.pesquisa button{
+    padding: 14px 12px;
+    background-color: #22c55e;
+    color: black;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.lista-produtos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.produto{
+    background-color: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 20px;
+}
+.produto h3{
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 8px;
+}
+.produto p{
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+    color: #71717a;
+}
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.acoes button{
+    flex:1;
+    padding: 10px;
+    font-size: 14px;
+    background-color: transparent;
+    color: #e7e7e7;
+    border-radius: 8px;
+    border: 1px solid #3f3f46;
+    cursor: pointer;
+}
